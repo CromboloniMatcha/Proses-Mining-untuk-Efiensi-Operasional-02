@@ -1,0 +1,68 @@
+# ============================================================
+# requirements.txt
+# Project  : Integrasi Process Mining dengan BI
+#            untuk Efisiensi Operasional
+# Author   : [Nama Kamu]
+# Version  : 1.0.0
+# Python   : >= 3.9
+# ============================================================
+# Install : pip install -r requirements.txt
+# ============================================================
+
+# ------------------------------------------------------------------
+# CORE — Process Mining
+# ------------------------------------------------------------------
+pm4py==2.7.11                  # Process Mining library utama
+
+# ------------------------------------------------------------------
+# DATA MANIPULATION
+# ------------------------------------------------------------------
+pandas==2.1.4                  # DataFrame, time-series
+numpy==1.26.4                  # Array computing
+scipy==1.11.4                  # Statistical analysis
+
+# ------------------------------------------------------------------
+# VISUALISASI
+# ------------------------------------------------------------------
+matplotlib==3.8.2              # Static plots & Petri Net render
+plotly==5.18.0                 # Interactive charts untuk dashboard
+graphviz==0.20.1               # Render Petri Net / DFG (Python binding)
+kaleido==0.2.1                 # Export Plotly ke PNG/SVG/PDF
+
+# ------------------------------------------------------------------
+# BI DASHBOARD
+# ------------------------------------------------------------------
+streamlit==1.31.0              # Dashboard framework utama
+streamlit-option-menu==0.3.12  # Sidebar navigation
+streamlit-aggrid==0.3.4.post3  # Interactive table di Streamlit
+
+# ------------------------------------------------------------------
+# JUPYTERLAB EXTENSIONS (sudah punya JupyterLab, tidak perlu install ulang)
+# ------------------------------------------------------------------
+ipykernel==6.29.0              # Kernel — wajib agar project terbaca di JupyterLab
+ipywidgets==8.1.1              # Widget interaktif (progress bar, slider) di notebook
+jupyterlab-widgets==3.0.9      # Render ipywidgets di JupyterLab (beda dari notebook classic)
+nbformat==5.9.2                # Baca/tulis format .ipynb
+# CATATAN: jangan install jupyter/notebook — pakai JupyterLab yang sudah ada
+
+# ------------------------------------------------------------------
+# MACHINE LEARNING (opsional — predictive monitoring)
+# ------------------------------------------------------------------
+scikit-learn==1.4.0            # Clustering, classification
+
+# ------------------------------------------------------------------
+# EXPORT & REPORTING
+# ------------------------------------------------------------------
+openpyxl==3.1.2                # Export ke Excel (.xlsx)
+xlsxwriter==3.1.9              # Excel writer dengan formatting
+fpdf2==2.7.8                   # Generate laporan PDF
+Jinja2==3.1.3                  # Template engine untuk report HTML
+
+# ------------------------------------------------------------------
+# UTILITIES
+# ------------------------------------------------------------------
+python-dotenv==1.0.0           # Load config dari .env
+tqdm==4.66.1                   # Progress bar
+loguru==0.7.2                  # Logging yang lebih baik
+pyarrow==14.0.2                # Fast parquet read/write
+lxml==5.1.0                    # XML/XES parsing support

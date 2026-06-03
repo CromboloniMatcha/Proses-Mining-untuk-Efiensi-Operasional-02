@@ -1,0 +1,28 @@
+# ==============================================
+# .gitignore — Process Mining BI Project
+# ==============================================
+
+# Data (jangan commit dataset besar ke Git)
+data/raw/
+data/processed/
+data/exports/
+*.xes
+*.xes.gz
+*.parquet
+
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports output
+reports/*.pdf
+reports/*.xlsx
